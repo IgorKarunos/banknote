@@ -1,0 +1,394 @@
+[
+  {
+    "value": 5,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5rub/",
+    "image": "https://cbr.ru/StaticHtml/File/96637/5r_97_av.jpg",
+    "file": "5/cbr_5r_97_av.jpg"
+  },
+  {
+    "value": 5,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5rub/",
+    "image": "https://cbr.ru/StaticHtml/File/96637/5r_97_rv.jpg",
+    "file": "5/cbr_5r_97_rv.jpg"
+  },
+  {
+    "value": 10,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/10rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96642/10r_97_av.jpg",
+    "file": "10/cbr_10r_97_av.jpg"
+  },
+  {
+    "value": 10,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/10rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96642/10r_97_rv.jpg",
+    "file": "10/cbr_10r_97_rv.jpg"
+  },
+  {
+    "value": 10,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/10rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96679/10r_01_av.jpg",
+    "file": "10/cbr_10r_01_av.jpg"
+  },
+  {
+    "value": 10,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/10rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96679/10r_01_rv.jpg",
+    "file": "10/cbr_10r_01_rv.jpg"
+  },
+  {
+    "value": 10,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/10rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96680/10r_04_av.jpg",
+    "file": "10/cbr_10r_04_av.jpg"
+  },
+  {
+    "value": 10,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/10rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96680/10r_04_rv.jpg",
+    "file": "10/cbr_10r_04_rv.jpg"
+  },
+  {
+    "value": 50,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/50rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96648/50r_97_av.jpg",
+    "file": "50/cbr_50r_97_av.jpg"
+  },
+  {
+    "value": 50,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/50rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96648/50r_97_rv.jpg",
+    "file": "50/cbr_50r_97_rv.jpg"
+  },
+  {
+    "value": 50,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/50rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96681/50r_01_av.jpg",
+    "file": "50/cbr_50r_01_av.jpg"
+  },
+  {
+    "value": 50,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/50rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96681/50r_01_rv.jpg",
+    "file": "50/cbr_50r_01_rv.jpg"
+  },
+  {
+    "value": 50,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/50rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96682/50r_04_av.jpg",
+    "file": "50/cbr_50r_04_av.jpg"
+  },
+  {
+    "value": 50,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/50rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96682/50r_04_rv.jpg",
+    "file": "50/cbr_50r_04_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96653/100r_97_av.jpg",
+    "file": "100/cbr_100r_97_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96653/100r_97_rv.jpg",
+    "file": "100/cbr_100r_97_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96683/100r_01_av.jpg",
+    "file": "100/cbr_100r_01_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96683/100r_01_rv.jpg",
+    "file": "100/cbr_100r_01_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96684/100r_04_av.jpg",
+    "file": "100/cbr_100r_04_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96684/100r_04_rv.jpg",
+    "file": "100/cbr_100r_04_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2022",
+    "image": "https://cbr.ru/StaticHtml/File/138723/100r_22_av.jpg",
+    "file": "100/cbr_100r_22_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2022",
+    "image": "https://cbr.ru/StaticHtml/File/138723/100r_22_rv.jpg",
+    "file": "100/cbr_100r_22_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2026",
+    "image": "https://cbr.ru/StaticHtml/File/194038/100r_26_av.jpg",
+    "file": "100/cbr_100r_26_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/100rub/?tab.current=y2026",
+    "image": "https://cbr.ru/StaticHtml/File/194038/100r_26_rv.jpg",
+    "file": "100/cbr_100r_26_rv.jpg"
+  },
+  {
+    "value": 200,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/200rub/",
+    "image": "https://cbr.ru/StaticHtml/File/96658/200r_17_av.jpg",
+    "file": "200/cbr_200r_17_av.jpg"
+  },
+  {
+    "value": 200,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/200rub/",
+    "image": "https://cbr.ru/StaticHtml/File/96658/200r_17_rv.jpg",
+    "file": "200/cbr_200r_17_rv.jpg"
+  },
+  {
+    "value": 500,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96663/500r_97_av.jpg",
+    "file": "500/cbr_500r_97_av.jpg"
+  },
+  {
+    "value": 500,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96663/500r_97_rv.jpg",
+    "file": "500/cbr_500r_97_rv.jpg"
+  },
+  {
+    "value": 500,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96685/500r_01_av.jpg",
+    "file": "500/cbr_500r_01_av.jpg"
+  },
+  {
+    "value": 500,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y2001",
+    "image": "https://cbr.ru/StaticHtml/File/96685/500r_01_rv.jpg",
+    "file": "500/cbr_500r_01_rv.jpg"
+  },
+  {
+    "value": 500,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96686/500r_04_av.jpg",
+    "file": "500/cbr_500r_04_av.jpg"
+  },
+  {
+    "value": 500,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96686/500r_04_rv.jpg",
+    "file": "500/cbr_500r_04_rv.jpg"
+  },
+  {
+    "value": 500,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y2010",
+    "image": "https://cbr.ru/StaticHtml/File/96687/500r_10_av.jpg",
+    "file": "500/cbr_500r_10_av.jpg"
+  },
+  {
+    "value": 500,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/500rub/?tab.current=y2010",
+    "image": "https://cbr.ru/StaticHtml/File/96687/500r_10_rv.jpg",
+    "file": "500/cbr_500r_10_rv.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96668/1000r_97_av.jpg",
+    "file": "1000/cbr_1000r_97_av.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96668/1000r_97_rv.jpg",
+    "file": "1000/cbr_1000r_97_rv.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96690/1000r_04_av.jpg",
+    "file": "1000/cbr_1000r_04_av.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y2004",
+    "image": "https://cbr.ru/StaticHtml/File/96690/1000r_04_rv.jpg",
+    "file": "1000/cbr_1000r_04_rv.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y2010",
+    "image": "https://cbr.ru/StaticHtml/File/96691/1000r_10_av.jpg",
+    "file": "1000/cbr_1000r_10_av.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y2010",
+    "image": "https://cbr.ru/StaticHtml/File/96691/1000r_10_rv.jpg",
+    "file": "1000/cbr_1000r_10_rv.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y2025",
+    "image": "https://cbr.ru/StaticHtml/File/154639/1000r_25_av.jpg",
+    "file": "1000/cbr_1000r_25_av.jpg"
+  },
+  {
+    "value": 1000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/1000rub/?tab.current=y2025",
+    "image": "https://cbr.ru/StaticHtml/File/154639/1000r_25_rv.jpg",
+    "file": "1000/cbr_1000r_25_rv.jpg"
+  },
+  {
+    "value": 2000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/2000rub/",
+    "image": "https://cbr.ru/StaticHtml/File/96673/2000r_17_av.jpg",
+    "file": "2000/cbr_2000r_17_av.jpg"
+  },
+  {
+    "value": 2000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/2000rub/",
+    "image": "https://cbr.ru/StaticHtml/File/96673/2000r_17_rv.jpg",
+    "file": "2000/cbr_2000r_17_rv.jpg"
+  },
+  {
+    "value": 5000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5000rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96678/5000r_97_av.jpg",
+    "file": "5000/cbr_5000r_97_av.jpg"
+  },
+  {
+    "value": 5000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5000rub/?tab.current=y1997",
+    "image": "https://cbr.ru/StaticHtml/File/96678/5000r_97_rv.jpg",
+    "file": "5000/cbr_5000r_97_rv.jpg"
+  },
+  {
+    "value": 5000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5000rub/?tab.current=y2010",
+    "image": "https://cbr.ru/StaticHtml/File/96700/5000r_10_av.jpg",
+    "file": "5000/cbr_5000r_10_av.jpg"
+  },
+  {
+    "value": 5000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5000rub/?tab.current=y2010",
+    "image": "https://cbr.ru/StaticHtml/File/96700/5000r_10_rv.jpg",
+    "file": "5000/cbr_5000r_10_rv.jpg"
+  },
+  {
+    "value": 5000,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5000rub/?tab.current=y2023",
+    "image": "https://cbr.ru/StaticHtml/File/154646/5000r_23_av.jpg",
+    "file": "5000/cbr_5000r_23_av.jpg"
+  },
+  {
+    "value": 5000,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/banknotes/5000rub/?tab.current=y2023",
+    "image": "https://cbr.ru/StaticHtml/File/154646/5000r_23_rv.jpg",
+    "file": "5000/cbr_5000r_23_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/memorable_banknotes/100rub/?tab.current=y2014",
+    "image": "https://cbr.ru/StaticHtml/File/98108/100r_14_av.jpg",
+    "file": "100/cbr_100r_14_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/memorable_banknotes/100rub/?tab.current=y2014",
+    "image": "https://cbr.ru/StaticHtml/File/98108/100r_14_rv.jpg",
+    "file": "100/cbr_100r_14_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/memorable_banknotes/100rub/?tab.current=y2015",
+    "image": "https://cbr.ru/StaticHtml/File/98116/100r_15_av.jpg",
+    "file": "100/cbr_100r_15_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/memorable_banknotes/100rub/?tab.current=y2015",
+    "image": "https://cbr.ru/StaticHtml/File/98116/100r_15_rv.jpg",
+    "file": "100/cbr_100r_15_rv.jpg"
+  },
+  {
+    "value": 100,
+    "side": "av",
+    "page": "https://cbr.ru/cash_circulation/memorable_banknotes/100rub/?tab.current=y2018",
+    "image": "https://cbr.ru/StaticHtml/File/98117/100r_18_av.jpg",
+    "file": "100/cbr_100r_18_av.jpg"
+  },
+  {
+    "value": 100,
+    "side": "rv",
+    "page": "https://cbr.ru/cash_circulation/memorable_banknotes/100rub/?tab.current=y2018",
+    "image": "https://cbr.ru/StaticHtml/File/98117/100r_18_rv.jpg",
+    "file": "100/cbr_100r_18_rv.jpg"
+  }
+]
